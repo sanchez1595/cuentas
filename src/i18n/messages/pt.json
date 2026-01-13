@@ -1,0 +1,190 @@
+{
+  "auth": {
+    "login": {
+      "title": "Entre na sua conta",
+      "subtitle": "Digite seu email para acessar sua conta",
+      "email": "Email",
+      "emailPlaceholder": "voce@email.com",
+      "password": "Senha",
+      "forgotPassword": "Esqueceu sua senha?",
+      "submit": "Entrar",
+      "submitting": "Entrando...",
+      "noAccount": "Nao tem uma conta?",
+      "signUp": "Cadastre-se",
+      "successMessage": "Login realizado com sucesso",
+      "errorInvalidCredentials": "Credenciais invalidas",
+      "errorGeneric": "Erro ao fazer login"
+    },
+    "signup": {
+      "title": "Crie sua conta",
+      "subtitle": "Digite suas informacoes para se cadastrar",
+      "name": "Nome",
+      "namePlaceholder": "Seu nome",
+      "email": "Email",
+      "emailPlaceholder": "voce@email.com",
+      "password": "Senha",
+      "confirmPassword": "Confirmar senha",
+      "submit": "Criar conta",
+      "submitting": "Criando conta...",
+      "hasAccount": "Ja tem uma conta?",
+      "signIn": "Entre",
+      "successMessage": "Conta criada com sucesso",
+      "errorGeneric": "Erro ao criar conta"
+    },
+    "forgotPassword": {
+      "title": "Recuperar senha",
+      "subtitle": "Digite seu email e enviaremos um link para redefinir sua senha",
+      "email": "Email",
+      "emailPlaceholder": "voce@email.com",
+      "submit": "Enviar link",
+      "submitting": "Enviando...",
+      "backToLogin": "Voltar ao login",
+      "successMessage": "Um link foi enviado para seu email",
+      "errorGeneric": "Erro ao enviar link"
+    },
+    "otp": {
+      "title": "Verificacao de codigo",
+      "subtitle": "Digite o codigo que enviamos para seu email",
+      "code": "Codigo de verificacao",
+      "codePlaceholder": "Digite o codigo",
+      "submit": "Verificar",
+      "submitting": "Verificando...",
+      "resend": "Reenviar codigo",
+      "resending": "Reenviando...",
+      "successMessage": "Codigo verificado com sucesso",
+      "errorInvalidCode": "Codigo invalido",
+      "errorGeneric": "Erro ao verificar codigo",
+      "resendSuccess": "Codigo reenviado com sucesso"
+    },
+    "social": {
+      "continueWith": "Ou continue com",
+      "google": "Google",
+      "github": "GitHub"
+    }
+  },
+  "navigation": {
+    "sidebar": {
+      "dashboard": "Painel",
+      "playground": "Playground",
+      "history": "Historico",
+      "starred": "Favoritos",
+      "models": "Modelos",
+      "genesis": "Genesis",
+      "explorer": "Explorador",
+      "quantum": "Quantum",
+      "documentation": "Documentacao",
+      "introduction": "Introducao",
+      "getStarted": "Comecar",
+      "tutorials": "Tutoriais",
+      "changelog": "Mudancas",
+      "settings": "Configuracoes",
+      "general": "Geral",
+      "team": "Equipe",
+      "billing": "Cobranca",
+      "limits": "Limites",
+      "analytics": "Analiticas",
+      "campaigns": "Campanhas",
+      "content": "Conteudo",
+      "audience": "Audiencia",
+      "automation": "Automacao",
+      "integrations": "Integracoes",
+      "help": "Ajuda",
+      "logout": "Sair"
+    },
+    "projects": {
+      "designEngineering": "Engenharia de Design",
+      "salesMarketing": "Vendas e Marketing",
+      "travel": "Viagens"
+    },
+    "secondary": {
+      "support": "Suporte",
+      "feedback": "Feedback"
+    },
+    "branding": {
+      "name": "Marketing Hub",
+      "subtitle": "Enterprise"
+    },
+    "labels": {
+      "platform": "Plataforma",
+      "projects": "Projetos"
+    },
+    "projectActions": {
+      "viewProject": "Ver Projeto",
+      "shareProject": "Compartilhar Projeto",
+      "deleteProject": "Excluir Projeto",
+      "more": "Mais"
+    },
+    "userMenu": {
+      "profile": "Perfil",
+      "settings": "Configuracoes",
+      "billing": "Cobranca",
+      "team": "Equipe",
+      "logout": "Sair"
+    }
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "save": "Salvar",
+    "saving": "Salvando...",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "deleting": "Excluindo...",
+    "edit": "Editar",
+    "create": "Criar",
+    "update": "Atualizar",
+    "updating": "Atualizando...",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "refresh": "Atualizar",
+    "close": "Fechar",
+    "open": "Abrir",
+    "confirm": "Confirmar",
+    "back": "Voltar",
+    "next": "Proximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "reset": "Redefinir",
+    "clear": "Limpar",
+    "selectAll": "Selecionar tudo",
+    "deselectAll": "Desmarcar tudo",
+    "noResults": "Sem resultados",
+    "noData": "Sem dados",
+    "success": "Sucesso",
+    "warning": "Aviso",
+    "info": "Informacao",
+    "yes": "Sim",
+    "no": "Nao"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Bem-vindo de volta",
+    "overview": "Visao geral",
+    "recentActivity": "Atividade recente",
+    "quickActions": "Acoes rapidas",
+    "stats": {
+      "totalVisitors": "Visitantes totais",
+      "totalCampaigns": "Campanhas totais",
+      "conversionRate": "Taxa de conversao",
+      "revenue": "Receita"
+    },
+    "widgets": {
+      "performance": "Desempenho",
+      "topCampaigns": "Principais campanhas",
+      "audienceGrowth": "Crescimento de audiencia",
+      "engagementRate": "Taxa de engajamento"
+    }
+  },
+  "errors": {
+    "required": "Este campo e obrigatorio",
+    "invalidEmail": "Email invalido",
+    "passwordMinLength": "A senha deve ter pelo menos {min} caracteres",
+    "passwordMismatch": "As senhas nao coincidem",
+    "somethingWentWrong": "Algo deu errado",
+    "notFound": "Nao encontrado",
+    "unauthorized": "Nao autorizado",
+    "forbidden": "Acesso negado",
+    "serverError": "Erro do servidor"
+  }
+}

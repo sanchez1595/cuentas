@@ -1,0 +1,190 @@
+{
+  "auth": {
+    "login": {
+      "title": "Sign in to your account",
+      "subtitle": "Enter your email to access your account",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "password": "Password",
+      "forgotPassword": "Forgot your password?",
+      "submit": "Sign in",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "successMessage": "Successfully signed in",
+      "errorInvalidCredentials": "Invalid credentials",
+      "errorGeneric": "Error signing in"
+    },
+    "signup": {
+      "title": "Create your account",
+      "subtitle": "Enter your information to sign up",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "submit": "Create account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "successMessage": "Account created successfully",
+      "errorGeneric": "Error creating account"
+    },
+    "forgotPassword": {
+      "title": "Recover password",
+      "subtitle": "Enter your email and we'll send you a link to reset your password",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "submit": "Send link",
+      "submitting": "Sending...",
+      "backToLogin": "Back to login",
+      "successMessage": "A link has been sent to your email",
+      "errorGeneric": "Error sending link"
+    },
+    "otp": {
+      "title": "Code verification",
+      "subtitle": "Enter the code we sent to your email",
+      "code": "Verification code",
+      "codePlaceholder": "Enter the code",
+      "submit": "Verify",
+      "submitting": "Verifying...",
+      "resend": "Resend code",
+      "resending": "Resending...",
+      "successMessage": "Code verified successfully",
+      "errorInvalidCode": "Invalid code",
+      "errorGeneric": "Error verifying code",
+      "resendSuccess": "Code resent successfully"
+    },
+    "social": {
+      "continueWith": "Or continue with",
+      "google": "Google",
+      "github": "GitHub"
+    }
+  },
+  "navigation": {
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "playground": "Playground",
+      "history": "History",
+      "starred": "Starred",
+      "models": "Models",
+      "genesis": "Genesis",
+      "explorer": "Explorer",
+      "quantum": "Quantum",
+      "documentation": "Documentation",
+      "introduction": "Introduction",
+      "getStarted": "Get Started",
+      "tutorials": "Tutorials",
+      "changelog": "Changelog",
+      "settings": "Settings",
+      "general": "General",
+      "team": "Team",
+      "billing": "Billing",
+      "limits": "Limits",
+      "analytics": "Analytics",
+      "campaigns": "Campaigns",
+      "content": "Content",
+      "audience": "Audience",
+      "automation": "Automation",
+      "integrations": "Integrations",
+      "help": "Help",
+      "logout": "Logout"
+    },
+    "projects": {
+      "designEngineering": "Design Engineering",
+      "salesMarketing": "Sales & Marketing",
+      "travel": "Travel"
+    },
+    "secondary": {
+      "support": "Support",
+      "feedback": "Feedback"
+    },
+    "branding": {
+      "name": "Marketing Hub",
+      "subtitle": "Enterprise"
+    },
+    "labels": {
+      "platform": "Platform",
+      "projects": "Projects"
+    },
+    "projectActions": {
+      "viewProject": "View Project",
+      "shareProject": "Share Project",
+      "deleteProject": "Delete Project",
+      "more": "More"
+    },
+    "userMenu": {
+      "profile": "Profile",
+      "settings": "Settings",
+      "billing": "Billing",
+      "team": "Team",
+      "logout": "Logout"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "deleting": "Deleting...",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "updating": "Updating...",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh",
+    "close": "Close",
+    "open": "Open",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "reset": "Reset",
+    "clear": "Clear",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "noResults": "No results",
+    "noData": "No data",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Info",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "overview": "Overview",
+    "recentActivity": "Recent activity",
+    "quickActions": "Quick actions",
+    "stats": {
+      "totalVisitors": "Total visitors",
+      "totalCampaigns": "Total campaigns",
+      "conversionRate": "Conversion rate",
+      "revenue": "Revenue"
+    },
+    "widgets": {
+      "performance": "Performance",
+      "topCampaigns": "Top campaigns",
+      "audienceGrowth": "Audience growth",
+      "engagementRate": "Engagement rate"
+    }
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email",
+    "passwordMinLength": "Password must be at least {min} characters",
+    "passwordMismatch": "Passwords do not match",
+    "somethingWentWrong": "Something went wrong",
+    "notFound": "Not found",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Access denied",
+    "serverError": "Server error"
+  }
+}
