@@ -53,7 +53,11 @@ export function addResponseInterceptor(interceptor: ResponseInterceptor): () => 
  * Build URL with query parameters
  */
 function buildUrl(endpoint: string, params?: Record<string, string | number | boolean | undefined>): string {
-  const url = new URL(endpoint, API_BASE_URL.startsWith('http') ? API_BASE_URL : `${typeof window !== 'undefined' ? window.location.origin : ''}${API_BASE_URL}`);
+  const origin = API_BASE_URL.startsWith('http')
+    ? ''
+    : (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000');
+
+  const url = new URL(`${origin}${API_BASE_URL}${endpoint}`);
 
   if (params) {
     Object.entries(params).forEach(([key, value]) => {

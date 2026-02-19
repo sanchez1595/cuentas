@@ -1,118 +1,111 @@
 {
-  "auth": {
-    "login": {
-      "title": "Inicia sesion en tu cuenta",
-      "subtitle": "Ingresa tu email para acceder a tu cuenta",
-      "email": "Email",
-      "emailPlaceholder": "tu@email.com",
-      "password": "Contrasena",
-      "forgotPassword": "Olvidaste tu contrasena?",
-      "submit": "Iniciar sesion",
-      "submitting": "Iniciando sesion...",
-      "noAccount": "No tienes una cuenta?",
-      "signUp": "Registrate",
-      "successMessage": "Inicio de sesion exitoso",
-      "errorInvalidCredentials": "Credenciales invalidas",
-      "errorGeneric": "Error al iniciar sesion"
+  "finance": {
+    "months": {
+      "1": "Enero",
+      "2": "Febrero",
+      "3": "Marzo",
+      "4": "Abril",
+      "5": "Mayo",
+      "6": "Junio",
+      "7": "Julio",
+      "8": "Agosto",
+      "9": "Septiembre",
+      "10": "Octubre",
+      "11": "Noviembre",
+      "12": "Diciembre"
     },
-    "signup": {
-      "title": "Crea tu cuenta",
-      "subtitle": "Ingresa tus datos para registrarte",
+    "income": {
+      "title": "Ingresos",
+      "addIncome": "Agregar Ingreso",
+      "totalIncome": "Total Ingresos",
+      "paidWith": "Se paga con"
+    },
+    "fixedExpenses": {
+      "title": "Gastos Fijos",
+      "addExpense": "Agregar Gasto Fijo",
+      "budget": "Presupuesto",
+      "actual": "Actual",
+      "type": "Tipo",
+      "category": "Categoria"
+    },
+    "variableExpenses": {
+      "title": "Gastos Variables",
+      "addExpense": "Agregar Gasto Variable"
+    },
+    "savings": {
+      "title": "Ahorros",
+      "addGoal": "Nueva Meta",
+      "objective": "Objetivo",
+      "saved": "Ahorrado",
+      "remaining": "Falta por Ahorrar",
+      "progress": "Progreso",
+      "startDate": "Fecha Inicio",
+      "endDate": "Fecha Fin",
+      "daysRemaining": "Dias Restantes",
+      "monthsRemaining": "Meses Restantes",
+      "dailyNeeded": "Ahorro Diario Necesario",
+      "monthlyNeeded": "Ahorro Mensual Necesario"
+    },
+    "investments": {
+      "title": "Inversiones",
+      "addInvestment": "Agregar Inversion"
+    },
+    "debts": {
+      "title": "Deudas",
+      "addDebt": "Nueva Deuda",
+      "snowball": "Bola de Nieve",
+      "principal": "Capital",
+      "annualRate": "Tasa Anual",
+      "monthlyRate": "Tasa Mensual",
+      "monthlyPayment": "Cuota Mensual",
+      "remainingBalance": "Saldo Restante",
+      "totalDebts": "Total Deudas",
+      "totalPaid": "Total Pagado",
+      "totalRemaining": "Falta por Pagar"
+    },
+    "summary": {
+      "title": "Resumen Anual",
+      "totalIncome": "Total Ingresos",
+      "totalExpenses": "Total Gastos",
+      "totalSaved": "Total Ahorrado",
+      "totalDebtPaid": "Deudas Pagadas",
+      "budgetRemaining": "Presupuesto por Asignar",
+      "totalSpent": "Total Gastado"
+    },
+    "common": {
       "name": "Nombre",
-      "namePlaceholder": "Tu nombre",
-      "email": "Email",
-      "emailPlaceholder": "tu@email.com",
-      "password": "Contrasena",
-      "confirmPassword": "Confirmar contrasena",
-      "submit": "Crear cuenta",
-      "submitting": "Creando cuenta...",
-      "hasAccount": "Ya tienes una cuenta?",
-      "signIn": "Inicia sesion",
-      "successMessage": "Cuenta creada exitosamente",
-      "errorGeneric": "Error al crear la cuenta"
-    },
-    "forgotPassword": {
-      "title": "Recuperar contrasena",
-      "subtitle": "Ingresa tu email y te enviaremos un enlace para restablecer tu contrasena",
-      "email": "Email",
-      "emailPlaceholder": "tu@email.com",
-      "submit": "Enviar enlace",
-      "submitting": "Enviando...",
-      "backToLogin": "Volver al inicio de sesion",
-      "successMessage": "Se ha enviado un enlace a tu email",
-      "errorGeneric": "Error al enviar el enlace"
-    },
-    "otp": {
-      "title": "Verificacion de codigo",
-      "subtitle": "Ingresa el codigo que enviamos a tu email",
-      "code": "Codigo de verificacion",
-      "codePlaceholder": "Ingresa el codigo",
-      "submit": "Verificar",
-      "submitting": "Verificando...",
-      "resend": "Reenviar codigo",
-      "resending": "Reenviando...",
-      "successMessage": "Codigo verificado correctamente",
-      "errorInvalidCode": "Codigo invalido",
-      "errorGeneric": "Error al verificar el codigo",
-      "resendSuccess": "Codigo reenviado exitosamente"
-    },
-    "social": {
-      "continueWith": "O continua con",
-      "google": "Google",
-      "github": "GitHub"
+      "amount": "Monto",
+      "paid": "Pagado",
+      "pending": "Pendiente",
+      "needs": "Necesidades",
+      "wants": "Deseos",
+      "addConcept": "Agregar concepto...",
+      "copyPreviousMonth": "Copiar mes anterior",
+      "collapseAll": "Colapsar todo",
+      "expandAll": "Expandir todo",
+      "delete": "Eliminar",
+      "edit": "Editar",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "total": "Total",
+      "noData": "Sin datos"
     }
   },
   "navigation": {
     "sidebar": {
-      "dashboard": "Panel de Control",
-      "playground": "Playground",
-      "history": "Historial",
-      "starred": "Favoritos",
-      "models": "Modelos",
-      "genesis": "Genesis",
-      "explorer": "Explorador",
-      "quantum": "Quantum",
-      "documentation": "Documentacion",
-      "introduction": "Introduccion",
-      "getStarted": "Comenzar",
-      "tutorials": "Tutoriales",
-      "changelog": "Cambios",
-      "settings": "Configuracion",
-      "general": "General",
-      "team": "Equipo",
-      "billing": "Facturacion",
-      "limits": "Limites",
-      "analytics": "Analiticas",
-      "campaigns": "Campanas",
-      "content": "Contenido",
-      "audience": "Audiencia",
-      "automation": "Automatizacion",
-      "integrations": "Integraciones",
-      "help": "Ayuda",
-      "logout": "Cerrar sesion"
-    },
-    "projects": {
-      "designEngineering": "Ingenieria de Diseno",
-      "salesMarketing": "Ventas y Marketing",
-      "travel": "Viajes"
-    },
-    "secondary": {
-      "support": "Soporte",
-      "feedback": "Comentarios"
+      "dashboard": "Dashboard",
+      "monthlyControl": "Control Mensual",
+      "allocation": "Asignacion",
+      "annualSummary": "Resumen Anual",
+      "savings": "Ahorros",
+      "debts": "Deudas"
     },
     "branding": {
-      "name": "Marketing Hub",
-      "subtitle": "Enterprise"
+      "name": "Cuentas",
+      "subtitle": "Finanzas Personales"
     },
     "labels": {
-      "platform": "Plataforma",
-      "projects": "Proyectos"
-    },
-    "projectActions": {
-      "viewProject": "Ver Proyecto",
-      "shareProject": "Compartir Proyecto",
-      "deleteProject": "Eliminar Proyecto",
-      "more": "Mas"
+      "platform": "Modulos"
     },
     "userMenu": {
       "profile": "Perfil",
@@ -164,16 +157,16 @@
     "recentActivity": "Actividad reciente",
     "quickActions": "Acciones rapidas",
     "stats": {
-      "totalVisitors": "Visitantes totales",
-      "totalCampaigns": "Campanas totales",
-      "conversionRate": "Tasa de conversion",
-      "revenue": "Ingresos"
+      "totalIncome": "Total Ingresos",
+      "totalExpenses": "Total Gastos",
+      "savingsRate": "Tasa de Ahorro",
+      "netBalance": "Balance Neto"
     },
     "widgets": {
-      "performance": "Rendimiento",
-      "topCampaigns": "Campanas principales",
-      "audienceGrowth": "Crecimiento de audiencia",
-      "engagementRate": "Tasa de engagement"
+      "monthlyOverview": "Resumen del Mes",
+      "expenseBreakdown": "Desglose de Gastos",
+      "savingsProgress": "Progreso de Ahorros",
+      "debtProgress": "Progreso de Deudas"
     }
   },
   "errors": {

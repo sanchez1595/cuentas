@@ -1,14 +1,10 @@
 import {
-  BookOpen,
-  Bot,
-  Frame,
-  LifeBuoy,
-  Map,
-  PieChart,
-  Send,
-  Settings2,
-  SquareTerminal,
   LayoutDashboard,
+  Calendar,
+  ArrowRightLeft,
+  BarChart3,
+  PiggyBank,
+  CreditCard,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -47,65 +43,59 @@ export const navMain: NavItem[] = [
     isActive: true,
   },
   {
-    title: 'Playground',
-    url: '#',
-    icon: SquareTerminal,
+    title: 'Control Mensual',
+    url: '/mes',
+    icon: Calendar,
     items: [
-      { title: 'History', url: '#' },
-      { title: 'Starred', url: '#' },
-      { title: 'Settings', url: '#' },
+      { title: 'Enero', url: '/mes/2026/1' },
+      { title: 'Febrero', url: '/mes/2026/2' },
+      { title: 'Marzo', url: '/mes/2026/3' },
+      { title: 'Abril', url: '/mes/2026/4' },
+      { title: 'Mayo', url: '/mes/2026/5' },
+      { title: 'Junio', url: '/mes/2026/6' },
+      { title: 'Julio', url: '/mes/2026/7' },
+      { title: 'Agosto', url: '/mes/2026/8' },
+      { title: 'Septiembre', url: '/mes/2026/9' },
+      { title: 'Octubre', url: '/mes/2026/10' },
+      { title: 'Noviembre', url: '/mes/2026/11' },
+      { title: 'Diciembre', url: '/mes/2026/12' },
     ],
   },
   {
-    title: 'Models',
-    url: '#',
-    icon: Bot,
+    title: 'Asignacion',
+    url: '/asignacion',
+    icon: ArrowRightLeft,
+  },
+  {
+    title: 'Resumen Anual',
+    url: '/resumen',
+    icon: BarChart3,
     items: [
-      { title: 'Genesis', url: '#' },
-      { title: 'Explorer', url: '#' },
-      { title: 'Quantum', url: '#' },
+      { title: '2026', url: '/resumen/2026' },
+      { title: '2025', url: '/resumen/2025' },
     ],
   },
   {
-    title: 'Documentation',
-    url: '#',
-    icon: BookOpen,
-    items: [
-      { title: 'Introduction', url: '#' },
-      { title: 'Get Started', url: '#' },
-      { title: 'Tutorials', url: '#' },
-      { title: 'Changelog', url: '#' },
-    ],
+    title: 'Ahorros',
+    url: '/ahorros',
+    icon: PiggyBank,
   },
   {
-    title: 'Settings',
-    url: '#',
-    icon: Settings2,
-    items: [
-      { title: 'General', url: '#' },
-      { title: 'Team', url: '#' },
-      { title: 'Billing', url: '#' },
-      { title: 'Limits', url: '#' },
-    ],
+    title: 'Deudas',
+    url: '/deudas',
+    icon: CreditCard,
   },
 ]
 
-// Projects section
-export const navProjects: NavProject[] = [
-  { name: 'Design Engineering', url: '#', icon: Frame },
-  { name: 'Sales & Marketing', url: '#', icon: PieChart },
-  { name: 'Travel', url: '#', icon: Map },
-]
+// Projects section (empty for finance app)
+export const navProjects: NavProject[] = []
 
-// Secondary navigation (footer area)
-export const navSecondary: NavSecondaryItem[] = [
-  { title: 'Support', url: '#', icon: LifeBuoy },
-  { title: 'Feedback', url: '#', icon: Send },
-]
+// Secondary navigation (empty for finance app)
+export const navSecondary: NavSecondaryItem[] = []
 
 // App branding configuration
 export const appBranding = {
-  name: 'Marketing Hub',
-  subtitle: 'Enterprise',
+  name: 'Cuentas',
+  subtitle: 'Finanzas Personales',
   logo: '/images/logo.svg',
 }

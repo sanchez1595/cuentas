@@ -10,9 +10,9 @@ export const siteConfig = {
   // ============================================================================
   // Basic Information
   // ============================================================================
-  name: 'Marketing Hub',
+  name: 'Cuentas',
   description:
-    'Centralized marketing management platform for campaigns, analytics, and team collaboration. Streamline your marketing workflow with powerful tools and insights.',
+    'Finanzas Personales',
   url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
 
   // ============================================================================
@@ -20,33 +20,32 @@ export const siteConfig = {
   // ============================================================================
   ogImage: '/og-image.png',
   keywords: [
-    'marketing',
-    'analytics',
-    'campaigns',
-    'marketing automation',
-    'marketing dashboard',
-    'marketing analytics',
-    'campaign management',
-    'team collaboration',
-    'marketing insights',
-    'digital marketing',
+    'finanzas personales',
+    'presupuesto',
+    'gastos',
+    'ingresos',
+    'ahorro',
+    'cuentas',
+    'dinero',
+    'control financiero',
+    'gestión financiera',
   ],
 
   // ============================================================================
   // Social Media
   // ============================================================================
   twitter: {
-    creator: '@marketinghub',
-    site: '@marketinghub',
+    creator: '@cuentas',
+    site: '@cuentas',
   },
 
   // ============================================================================
   // External Links
   // ============================================================================
   links: {
-    twitter: 'https://twitter.com/marketinghub',
-    github: 'https://github.com/marketinghub',
-    linkedin: 'https://linkedin.com/company/marketinghub',
+    twitter: '',
+    github: '',
+    linkedin: '',
     docs: '/docs',
     support: '/support',
   },
@@ -61,8 +60,8 @@ export const siteConfig = {
   // Company Information
   // ============================================================================
   company: {
-    name: 'Marketing Hub',
-    email: 'hello@marketinghub.com',
+    name: 'Cuentas',
+    email: 'zamir@cuentas.local',
     address: 'Medellin, Colombia',
   },
 
@@ -71,10 +70,10 @@ export const siteConfig = {
   // ============================================================================
   features: {
     analytics: true,
-    campaigns: true,
-    teamCollaboration: true,
-    emailMarketing: true,
-    socialMedia: true,
+    campaigns: false,
+    teamCollaboration: false,
+    emailMarketing: false,
+    socialMedia: false,
     reporting: true,
   },
 } as const;

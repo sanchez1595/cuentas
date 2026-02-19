@@ -1,0 +1,236 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// =============================================
+// CONTROL MENSUAL
+// =============================================
+
+model Income {
+  id        String   @id @default(cuid())
+  year      Int
+  month     Int      // 1-12
+  name      String
+  amount    Float
+  color     String   @default("#3B82F6")
+  isPaid    Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Jerarquia padre-hijo
+  parentId String?
+  parent   Income?  @relation("IncomeHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children Income[] @relation("IncomeHierarchy")
+
+  allocations IncomeAllocation[]
+
+  @@index([year, month])
+  @@index([parentId])
+}
+
+model FixedExpense {
+  id        String   @id @default(cuid())
+  year      Int
+  month     Int
+  name      String
+  budget    Float
+  actual    Float    @default(0)
+  type      String   // "Necesidades" | "Deseos"
+  category  String
+  isPaid    Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Jerarquia padre-hijo
+  parentId  String?
+  parent    FixedExpense?  @relation("FixedExpenseHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children  FixedExpense[] @relation("FixedExpenseHierarchy")
+
+  // Factura asociada
+  invoiceId String?
+
+  @@index([year, month])
+  @@index([parentId])
+}
+
+model VariableExpense {
+  id        String   @id @default(cuid())
+  year      Int
+  month     Int
+  name      String
+  budget    Float
+  actual    Float    @default(0)
+  type      String   // "Necesidades" | "Deseos"
+  category  String
+  isPaid    Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Jerarquia padre-hijo
+  parentId  String?
+  parent    VariableExpense?  @relation("VariableExpenseHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children  VariableExpense[] @relation("VariableExpenseHierarchy")
+
+  // Factura asociada
+  invoiceId String?
+
+  @@index([year, month])
+  @@index([parentId])
+}
+
+// Vincula ingresos con gastos/ahorros/inversiones/deudas
+model IncomeAllocation {
+  id          String   @id @default(cuid())
+  incomeId    String
+  income      Income   @relation(fields: [incomeId], references: [id], onDelete: Cascade)
+  expenseType String   // "fixed" | "variable" | "saving" | "investment" | "debt"
+  expenseId   String   // ID del gasto/ahorro/inversión/deuda
+  amount      Float
+  createdAt   DateTime @default(now())
+
+  @@index([incomeId])
+  @@index([expenseType, expenseId])
+}
+
+model MonthlySaving {
+  id            String       @id @default(cuid())
+  year          Int
+  month         Int
+  savingsGoalId String?
+  savingsGoal   SavingsGoal? @relation(fields: [savingsGoalId], references: [id], onDelete: Cascade)
+  budgetAmount  Float
+  actualAmount  Float        @default(0)
+  isPaid        Boolean      @default(false)
+  order         Int          @default(0)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+
+  // Jerarquia padre-hijo
+  parentId String?
+  parent   MonthlySaving?  @relation("MonthlySavingHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children MonthlySaving[] @relation("MonthlySavingHierarchy")
+
+  @@unique([year, month, savingsGoalId])
+  @@index([year, month])
+  @@index([parentId])
+}
+
+model MonthlyInvestment {
+  id        String   @id @default(cuid())
+  year      Int
+  month     Int
+  name      String
+  budget    Float
+  isPaid    Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Jerarquia padre-hijo
+  parentId String?
+  parent   MonthlyInvestment?  @relation("InvestmentHierarchy", fields: [parentId], references: [id], onDelete: Cascade)
+  children MonthlyInvestment[] @relation("InvestmentHierarchy")
+
+  @@index([year, month])
+  @@index([parentId])
+}
+
+model MonthlyDebtPayment {
+  id           String   @id @default(cuid())
+  year         Int
+  month        Int
+  debtId       String
+  debt         Debt     @relation(fields: [debtId], references: [id], onDelete: Cascade)
+  budgetAmount Float
+  actualAmount Float    @default(0)
+  isPaid       Boolean  @default(false)
+  order        Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([year, month, debtId])
+  @@index([year, month])
+}
+
+// =============================================
+// AHORROS
+// =============================================
+
+model SavingsGoal {
+  id            String          @id @default(cuid())
+  name          String
+  targetAmount  Float
+  currentAmount Float           @default(0)
+  startDate     DateTime
+  endDate       DateTime
+  isActive      Boolean         @default(true)
+  order         Int             @default(0)
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+
+  contributions MonthlySaving[]
+}
+
+// =============================================
+// DEUDAS BOLA DE NIEVE
+// =============================================
+
+model Debt {
+  id                 String              @id @default(cuid())
+  name               String
+  principalAmount    Float
+  annualInterestRate Float
+  totalMonths        Int
+  monthlyPayment     Float
+  currentBalance     Float
+  isActive           Boolean             @default(true)
+  order              Int                 @default(0)
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+
+  payments MonthlyDebtPayment[]
+}
+
+// =============================================
+// CONFIGURACIÓN
+// =============================================
+
+model Category {
+  id    String  @id @default(cuid())
+  name  String  @unique
+  type  String  // "fixed" | "variable"
+  color String?
+  icon  String?
+  order Int     @default(0)
+}
+
+// =============================================
+// FACTURAS / INVOICES
+// =============================================
+
+model Invoice {
+  id               String   @id @default(cuid())
+  year             Int
+  month            Int
+  fileName         String
+  filePath         String
+  fileType         String   // "image/jpeg" | "image/png"
+  fileSize         Int
+  merchantName     String
+  invoiceDate      DateTime
+  totalAmount      Float
+  extractedData    String   // JSON string con lineItems
+  processingStatus String   @default("pending") // "pending"|"processing"|"completed"|"failed"
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([year, month])
+}

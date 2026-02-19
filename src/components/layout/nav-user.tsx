@@ -1,10 +1,9 @@
 'use client'
 
 import { useTransition } from 'react'
-import { BadgeCheck, Bell, Check, ChevronsUpDown, CreditCard, Globe, LogOut, Monitor, Moon, Sparkles, Sun } from 'lucide-react'
+import { BadgeCheck, Bell, Check, ChevronsUpDown, CreditCard, Globe, Monitor, Moon, Sparkles, Sun } from 'lucide-react'
 import { useTheme } from 'next-themes'
 import { useLocale } from 'next-intl'
-import { signOut } from 'next-auth/react'
 
 import { locales, localeNames, type Locale } from '@/i18n/config'
 import { setLocale } from '@/lib/actions/locale'
@@ -51,10 +50,6 @@ export function NavUser({ user }: NavUserProps) {
   const { setTheme, theme } = useTheme()
   const currentLocale = useLocale() as Locale
   const [isPending, startTransition] = useTransition()
-
-  const handleLogout = async () => {
-    await signOut({ callbackUrl: '/login' })
-  }
 
   const handleLocaleChange = (locale: Locale) => {
     startTransition(() => {
@@ -167,11 +162,6 @@ export function NavUser({ user }: NavUserProps) {
                 </DropdownMenuSubContent>
               </DropdownMenuSub>
             </DropdownMenuGroup>
-            <DropdownMenuSeparator />
-            <DropdownMenuItem onClick={handleLogout}>
-              <LogOut />
-              Log out
-            </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
       </SidebarMenuItem>

@@ -1,2 +1,2 @@
 // Custom hooks barrel export
-// Example: export { useDebounce } from './use-debounce';
+export { useCurrency, formatCOP, parseCOP } from './use-currency';

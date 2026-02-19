@@ -1,6 +1,3 @@
-import { auth } from '@/auth'
-import { redirect } from 'next/navigation'
-
 import { AppSidebar } from '@/components/layout'
 import {
   SidebarInset,
@@ -19,19 +16,13 @@ interface ProtectedLayoutProps {
   children: React.ReactNode
 }
 
-export default async function ProtectedLayout({ children }: ProtectedLayoutProps) {
-  const session = await auth()
+const user = {
+  name: 'Zamir',
+  email: 'zamir@cuentas.local',
+  avatar: undefined,
+}
 
-  if (!session?.user) {
-    redirect('/login')
-  }
-
-  const user = {
-    name: session.user.name || 'Usuario',
-    email: session.user.email || '',
-    avatar: session.user.image || undefined,
-  }
-
+export default function ProtectedLayout({ children }: ProtectedLayoutProps) {
   return (
     <SidebarProvider>
       <AppSidebar user={user} />
